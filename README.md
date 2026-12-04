@@ -1,10 +1,10 @@
 # Soil and Plant Conditions Notifier
 
 ## Description
-A Java console application that records soil and plant readings for each plot, compares them with the healthy ranges of the vegetable planted, and notifies the farmer when action is needed.
+A Java console application that records soil and plant readings for each plot, compares them with the healthy ranges of the vegetable or fruits planted, and notifies the farmer when action is needed.
 
 ## Problem Addressed
-Small-scale farmers and home growers who plant vegetables such as tomatoes often check soil and plants only by sight, so dry soil, overwatering, or unsuitable temperature and humidity are noticed late and can lower the quality and amount of the harvest. Farmers with several plots also find it hard to track what each plot needs and when.
+Small-scale farmers and home growers who plant vegetables such as tomatoes and fruits often check soil and plants only by sight, so dry soil, overwatering, or unsuitable temperature and humidity are noticed late and can lower the quality and amount of the harvest. Farmers with several plots also find it hard to track what each plot needs and when.
 
 ## Objectives
 **General:** Develop a Java application that monitors soil and plant conditions of vegetables (tomato as the main crop) and notifies farmers when a plot needs attention.
@@ -56,8 +56,8 @@ java Main
 ```
 
 ## Sample Screenshots
-![Main Menu](screenshots/main-menu.png)
-![Notification](screenshots/notification.png)
+![Main Menu](screenshots_main-menu.png)
+![Notification](screenshots_notification.png)
 
 ## Known Limitations
 - Readings are typed in manually
