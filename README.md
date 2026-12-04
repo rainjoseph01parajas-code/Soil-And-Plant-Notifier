@@ -30,7 +30,7 @@ Small-scale farmers and home growers who plant vegetables such as tomatoes often
 ## Technologies Used
 - Java (JDK 17 or later)
 - Git and GitHub
-- IDE: IntelliJ IDEA / VS Code *(edit to match)*
+- IDE: Arduino / VS Code
 
 ## Team Members and Roles
 | Name | Role | GitHub |
@@ -56,7 +56,8 @@ java Main
 ```
 
 ## Sample Screenshots
-*(Add images from the `screenshots/` folder after the app works.)*
+![Main Menu](screenshots/main-menu.png)
+![Notification](screenshots/notification.png)
 
 ## Known Limitations
 - Readings are typed in manually
